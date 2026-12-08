@@ -5,15 +5,15 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>vi</string>
     <key>CFBundleDisplayName</key>
-    <string>Hunghoho Recovery</string>
+    <string>iCheck Earsy</string>
     <key>CFBundleExecutable</key>
-    <string>HunghohoRecoveryIOS</string>
+    <string>iCheckEarsy</string>
     <key>CFBundleIdentifier</key>
-    <string>local.hunghoho.recovery.ios</string>
+    <string>local.icheck.earsy.ios</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>HunghohoRecoveryIOS</string>
+    <string>iCheck Earsy</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
