@@ -1,0 +1,33 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode & SDK versions
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Build & verify unsigned IPA
+        run: |
+          chmod +x Scripts/build_ios.sh
+          ./Scripts/build_ios.sh
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HunghohoRecoveryIOS-unsigned-ipa
+          path: |
+            dist/HunghohoRecoveryIOS-unsigned.ipa
+            dist/HunghohoRecoveryIOS-unsigned.ipa.sha256
+          if-no-files-found: error
