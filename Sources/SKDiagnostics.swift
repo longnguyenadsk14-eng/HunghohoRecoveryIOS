@@ -10,7 +10,7 @@ enum SKDiagnostics {
 
     static func runCompatibilityProbe(instantiate: Bool = true) -> String {
         var lines: [String] = []
-        lines.append("=== HUNGHOHO RECOVERY iOS — KIỂM TRA TƯƠNG THÍCH ===")
+        lines.append("=== iCheck Earsy — KIỂM TRA TƯƠNG THÍCH ===")
 
         let osVer = ProcessInfo.processInfo.operatingSystemVersion
         lines.append("iOS Runtime: \(osVer.majorVersion).\(osVer.minorVersion).\(osVer.patchVersion)")
