@@ -94,7 +94,7 @@ final class BLEManager: NSObject, ObservableObject {
             try? FileManager.default.createDirectory(at: logsDir, withIntermediateDirectories: true)
             let stampFmt = DateFormatter()
             stampFmt.dateFormat = "yyyyMMdd_HHmmss"
-            let fileName = "HunghohoRecovery_\(stampFmt.string(from: Date())).log"
+            let fileName = "iCheckEarsy_\(stampFmt.string(from: Date())).log"
             logFileURL = logsDir.appendingPathComponent(fileName)
         } else {
             logFileURL = nil
@@ -112,7 +112,7 @@ final class BLEManager: NSObject, ObservableObject {
         if let err = HHRecoveryEngine.runOfflineSelfTests() {
             appendLog("⚠ Tự kiểm tra offline phát hiện lỗi: \(err)")
         } else {
-            appendLog("Hunghoho Recovery iOS sẵn sàng. Ghép đôi (6 số) và Xóa (gõ XOA) là hai bước tách biệt.")
+            appendLog("iCheck Earsy sẵn sàng. Ghép đôi (6 số) và Xóa (gõ XOA) là hai bước tách biệt.")
         }
     }
 
