@@ -4,8 +4,8 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
-EXEC_NAME="HunghohoRecoveryIOS"
-IPA_NAME="HunghohoRecoveryIOS-unsigned.ipa"
+EXEC_NAME="iCheckEarsy"
+IPA_NAME="iCheckEarsy-unsigned.ipa"
 BUILD_DIR="$ROOT_DIR/build"
 OBJ_DIR="$BUILD_DIR/obj"
 PAYLOAD_DIR="$BUILD_DIR/Payload"
@@ -13,7 +13,7 @@ APP_DIR="$PAYLOAD_DIR/$EXEC_NAME.app"
 DIST_DIR="$ROOT_DIR/dist"
 
 echo "=================================================="
-echo "  Hunghoho Recovery iOS — Unsigned IPA Builder"
+echo "  iCheck Earsy — Unsigned IPA Builder"
 echo "=================================================="
 
 rm -rf "$BUILD_DIR" "$DIST_DIR"
