@@ -17,7 +17,7 @@ int main(int argc, const char *argv[]) {
             fprintf(stderr, "FAIL: HHRecoveryEngine.runOfflineSelfTests: %s\n", err.UTF8String);
             return 1;
         }
-        puts("PASS: All HunghohoRecoveryIOS offline C & Obj-C self-tests succeeded.");
+        puts("PASS: All iCheck Earsy offline C & Obj-C self-tests succeeded.");
         return 0;
     }
 }
