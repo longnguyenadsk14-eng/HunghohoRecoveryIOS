@@ -97,7 +97,7 @@ struct RootView: View {
             .frame(width: 34, height: 34)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text("Hunghoho Recovery")
+                Text("iCheck Earsy")
                     .font(.system(size: 16, weight: .bold))
                     .foregroundStyle(.white)
                 Text("iOS Nearby Recovery · 2 bước tách biệt")
